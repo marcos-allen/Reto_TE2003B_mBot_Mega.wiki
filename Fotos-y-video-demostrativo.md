@@ -16,6 +16,17 @@ A continuación se muestran imágenes del carrito desde distintas perspectivas:
 
 ***
 
+## Fotos del funcionamiento del algoritmo de visión computacional
+
+<table>
+    <tr>
+        <td>Frame (imagen digitalizada)<img src=https://github.com/user-attachments/assets/3f00ef69-092f-434d-a610-a12cf4892bed alt="Foto-1"></td>
+        <td>Región de interés (ROI)<img src=https://github.com/user-attachments/assets/bd1be8e0-fb16-4a16-869a-e68eecfe3846 alt="Roi"></td>
+    </tr>
+</table>
+
+***
+
 ## Video demostrativo
 
 * Enlace del video del funcionamiento (recorrido): [https://youtube.com/shorts/IIo0o2EpAxA?si=d6dVuvD735mxP_X_](https://youtube.com/shorts/IIo0o2EpAxA?si=d6dVuvD735mxP_X_)
