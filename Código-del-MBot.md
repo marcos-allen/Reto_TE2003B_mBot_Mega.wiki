@@ -1,4 +1,4 @@
-# Código en c del Atmega 2560
+# Código en C del Atmega 2560
 ### Programación de FreeRTOS en la tatjeta MegaPi con dos tareas, una interrupción y sin código arduino.
 ---
 
