@@ -29,5 +29,5 @@ A continuación se muestran imágenes del carrito desde distintas perspectivas:
 
 ## Video demostrativo
 
-* Enlace del video del funcionamiento [(recorrido):](https://youtube.com/shorts/IIo0o2EpAxA?si=d6dVuvD735mxP_X_)
-* Enlace del video demostrativo con explicaciones: [Explicaciones](https://drive.google.com/file/d/1w3leNbS1VErwspooKLQ3W8BoMVKv8uCp/view?usp=sharing)
+* Enlace del video del funcionamiento: [Recorrido](https://youtube.com/shorts/IIo0o2EpAxA?si=d6dVuvD735mxP_X_)
+* Enlace del video demostrativo: [Explicaciones](https://drive.google.com/file/d/1w3leNbS1VErwspooKLQ3W8BoMVKv8uCp/view?usp=sharing)
